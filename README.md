@@ -24,4 +24,4 @@ A **3D third-person game** made in **Unity 6** with C#.
 - **Systems:** a counter shows how many items you've collected, the player respawns after falling, and the sound follows your movement.
 
 ---
-Courses & projects: [Kuwait-University-Courses](https://github.com/1NaserQ8/Kuwait-University-Courses)
+Courses & projects: [Kuwait-University-Courses-and-Projects](https://github.com/1NaserQ8/Kuwait-University-Courses-and-Projects)
